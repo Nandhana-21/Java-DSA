@@ -1,4 +1,4 @@
-package myprjct;
+package NumberSeries;
 import java.util.*;
 public class DigitsWithSpace {
 

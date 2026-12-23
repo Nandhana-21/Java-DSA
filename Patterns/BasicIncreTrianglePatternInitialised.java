@@ -1,4 +1,4 @@
-package myprjct;
+package Patterns;
 
 public class BasicIncreTrianglePatternInitialised {
 

@@ -1,4 +1,5 @@
-package myprjct;
+package Patterns;
+
 
 import java.util.Scanner;
 

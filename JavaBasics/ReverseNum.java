@@ -1,4 +1,4 @@
-package myprjct;
+package JavaBasics;
 
 public class ReverseNum {
 

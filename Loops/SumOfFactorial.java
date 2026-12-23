@@ -1,4 +1,4 @@
-package myprjct;
+package Loops;
 
 import java.util.Scanner;
 

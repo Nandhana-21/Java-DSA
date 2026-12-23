@@ -1,4 +1,4 @@
-package myprjct;
+package NumberSeries;
 
 public class AmstrongNum {
 

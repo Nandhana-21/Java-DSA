@@ -1,5 +1,4 @@
-package myprjct;
-
+package JavaBasics;
 import java.util.Scanner;
 
 public class MaxIfElse {

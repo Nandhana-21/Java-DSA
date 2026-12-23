@@ -1,4 +1,4 @@
-package myprjct;
+package JavaBasics;
 
 import java.util.*;
 

@@ -1,4 +1,4 @@
-package myprjct;
+package Loops;
 
 public class CountDigit {
 	public static void main(String[] args) {
