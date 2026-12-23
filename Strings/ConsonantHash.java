@@ -1,5 +1,3 @@
-package myprjct;
-
 public class ConsonantHash {
 
 	public static void main(String[] args) {

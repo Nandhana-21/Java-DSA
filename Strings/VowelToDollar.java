@@ -1,4 +1,4 @@
-package myprjct;
+
 import java.util.*;
 public class VowelToDollar {
 

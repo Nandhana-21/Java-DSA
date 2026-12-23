@@ -1,4 +1,3 @@
-package myprjct;
 
 import java.util.Scanner;
 

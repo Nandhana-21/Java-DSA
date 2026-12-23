@@ -1,4 +1,3 @@
-package myprjct;
 
 public class ReverseString {
 

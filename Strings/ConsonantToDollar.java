@@ -1,5 +1,3 @@
-package myprjct;
-
 public class ConsonantToDollar {
 
 	public static void main(String[] args) {
