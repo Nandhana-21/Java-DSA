@@ -1,5 +1,4 @@
-package myprjct;
-
+package OneDArray;
 public class CountEvenOdd{
     public static void main(String[] args){
         int arr[]={10,56,35,47,50};

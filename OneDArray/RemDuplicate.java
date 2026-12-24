@@ -1,5 +1,4 @@
-package myprjct;
-
+package OneDArray;
 public class RemDuplicate {
 
 	public static void main(String[] args) {

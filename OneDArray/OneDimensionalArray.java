@@ -1,5 +1,4 @@
-package myprjct;
-
+package OneDArray;
 import java.util.*;
 public class OneDimensionalArray {
 

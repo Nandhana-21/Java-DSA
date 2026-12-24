@@ -1,5 +1,4 @@
-package myprjct;
-
+package OneDArray;
 public class SecondSmallest {
 
 	public static void main(String[] args) {

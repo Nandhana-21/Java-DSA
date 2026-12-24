@@ -1,5 +1,4 @@
-package myprjct;
-
+package OneDArray;
 public class Ascending {
 	public static void main(String[] args) {
 		int arr[]= {24,80,50,35,21};
