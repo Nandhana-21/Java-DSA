@@ -1,4 +1,4 @@
-package myprjct;
+package TwoDArray;
 
 import java.util.Scanner;
 

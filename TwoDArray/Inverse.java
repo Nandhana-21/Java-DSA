@@ -1,4 +1,5 @@
-package myprjct;
+package TwoDArray;
+
 
 public class Inverse {
 

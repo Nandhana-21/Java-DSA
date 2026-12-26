@@ -1,4 +1,5 @@
-package myprjct;
+package TwoDArray;
+
 import java.util.*;
 public class Basic2D {
 	public static void main(String[] args) {
