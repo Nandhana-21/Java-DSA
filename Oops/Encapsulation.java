@@ -2,8 +2,8 @@ package Oops;
 
 class BankAccount{
 	private double balance; //variable 
-	//Setter Method (set) – Used to assign or update a value.
-	//Getter Method (get) – Used to retrieve or access a value.
+    //variable - private
+    //method  - public
 	public double getbalance() {
 		return balance;
 	}
