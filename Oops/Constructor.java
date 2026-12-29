@@ -4,6 +4,7 @@ class Students{
 	int id;
 	String name;
 	Students(){ //constructor
+		//initialize an object when it is created
 		id=101;
 		name="Arun";
 	    }
